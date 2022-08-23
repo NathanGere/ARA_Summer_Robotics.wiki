@@ -20,7 +20,7 @@ This is the directory holding all code developed by collaborator _KayWojtowicz_.
 
 ### Matt's Code
 
-This is the directory holding all code developed by collaborator _Matthew Flores_. This includes code that works with a DepthAI camera in order to detect people and code for people seeking algorithms.
+This is the directory holding all code developed by collaborator _StixLegit14_. This includes code that works with a DepthAI camera in order to detect people and code for people seeking algorithms.
 
 ### Nate's Code
 
